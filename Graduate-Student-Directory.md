@@ -1,8 +1,10 @@
-# Wiki Page Links
+# Graduate Student information
 
 ---
 
-## [[GSR costs]]
+## Wiki Page Links
+
+[[GSR costs]]
 
 ---
 [[Home]]
