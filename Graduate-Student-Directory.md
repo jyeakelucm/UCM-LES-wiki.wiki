@@ -2,7 +2,7 @@
 
 ---
 
-[[GSR costs]]
+## [[GSR costs]]
 
 ---
 [[Home]]
