@@ -1,1 +1,1 @@
-[[Graduate Students - GSR costs]]
+[[GSR costs]]
