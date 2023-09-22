@@ -10,4 +10,4 @@
 ```
 
 Directory Links  
-[[Graduate Student Directory]]
+[[Contents: Graduate Students]]
