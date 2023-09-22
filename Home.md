@@ -11,4 +11,5 @@
 
 Links  
 - [[LES Planning Documents]]   
+- [[Important UC Merced Links]]   
 - [[Contents: Graduate Students]]
