@@ -32,7 +32,7 @@ From Mel:
 ---
 An email from Grad Student Funding:
 <br>
-```
+
 Below is a breakdown and you can adjust the numbers accordingly.  I don’t know the spring increase yet so I’m using this semester numbers.  The increase shouldn’t be too much.  The increase from April to this October is about $400.  So I would assume roughly around the same amount for spring 2024 or slightly higher.
 
 You can round it off and budget 14K for stipend and go down if that’s easier.
@@ -43,15 +43,11 @@ Stipend for spring 2024 (using Oct. 1 increase) = $5835.58 monthly*50% = $2917.7
 
 Tuition and Fees for spring 2024 = $9356.90 (already set)
 
-     13,130.05 (stipend)
-
-+    9356.90 (tuition and fees)
-
-    $22,486.95 Spring 2024
+     13,130.05 (stipend) +    9356.90 (tuition and fees) = $22,486.95 Spring 2024
 
 For Summer, that is up to the program to decide how they want to fund the student.  There is no enrollment required for summer so if they receive anything it’ll be just stipend.  Typically, you can do 3 months of summer funding at a GSR 2 pay and that would be $2917.79*3 (June, July & August)= $8753.37 for the summer months.
 
 If you add that to the spring cost it’ll roughly come out to about $31,240.32 for Spring and Summer 2024.
-```
+
 
 
