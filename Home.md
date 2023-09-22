@@ -10,5 +10,5 @@
 ```
 
 Links  
-[[LES Planning Documents]]   
-[[Contents: Graduate Students]]
+- [[LES Planning Documents]]   
+- [[Contents: Graduate Students]]
