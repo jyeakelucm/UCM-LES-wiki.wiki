@@ -4,4 +4,5 @@
 ### Graduate Students
 - [Report Graduate Student funding requests through GRIP (VPN required!)](https://grip.ucmerced.edu/fmi/webd)    
 
-
+### Research   
+- [UC Merced Software Resources](https://it.ucmerced.edu/software-list)   
