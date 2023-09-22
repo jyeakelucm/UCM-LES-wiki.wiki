@@ -28,3 +28,5 @@ Tuition and fees and health:
 From Mel:
 <br>
 <img width="625" alt="Screenshot 2023-09-22 at 9 26 12 AM" src="https://github.com/jyeakelucm/UCM-LES-wiki/assets/145791483/018e8824-c533-425e-b896-503e1f3a86c7">
+
+[[..]]
