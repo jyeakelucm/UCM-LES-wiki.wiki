@@ -4,7 +4,7 @@
 
 ## Wiki Page Links
 
-[[GSR costs]]
+- [[GSR costs]]   
 
 ---
 [[Home]]
