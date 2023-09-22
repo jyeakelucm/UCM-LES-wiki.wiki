@@ -9,5 +9,5 @@
                                           
 ```
 
-Directory Links  
+Links  
 [[Contents: Graduate Students]]
